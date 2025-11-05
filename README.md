@@ -1,5 +1,5 @@
 # Dự án "AeroEyes-SAR" (Autonomy OS)
-**Bài dự thi Zalo AI Challenge 2025: Tìm kiếm và Cứu nạn bằng Drone AI**
+**Tìm kiếm và Cứu nạn bằng Drone AI**
 
 ---
 
