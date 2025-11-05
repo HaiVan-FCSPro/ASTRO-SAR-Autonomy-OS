@@ -1,0 +1,23 @@
+{
+  "lat": 10.8231,
+  "lon": 106.6297,
+  "hourly": [
+    {
+      "dt": 1730072400,
+      "temp": 29.0,
+      "wind_speed": 2.0,
+      "pop": 0.1,
+      "visibility": 10000,
+      "weather": [{"id": 801, "main": "Clouds", "description": "few clouds"}]
+    },
+    {
+      "dt": 1730076000,
+      "temp": 29.5,
+      "wind_speed": 2.2,
+      "pop": 0.1,
+      "visibility": 10000,
+      "weather": [{"id": 801, "main": "Clouds", "description": "few clouds"}]
+    }
+  ],
+  "alerts": []
+}

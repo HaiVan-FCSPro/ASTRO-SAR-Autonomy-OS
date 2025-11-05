@@ -1,0 +1,23 @@
+{
+  "lat": 10.8231,
+  "lon": 106.6297,
+  "hourly": [
+    {
+      "dt": 1730072400,
+      "temp": 26.0,
+      "wind_speed": 12.0,
+      "pop": 0.8,
+      "visibility": 1500,
+      "weather": [{"id": 502, "main": "Rain", "description": "heavy intensity rain"}]
+    }
+  ],
+  "alerts": [
+    {
+      "sender_name": "Vietnam National Meteorological Center",
+      "event": "Tropical Storm Warning (SAR)",
+      "start": 1730070000,
+      "end": 1730156400,
+      "description": "Tropical Storm 'ASTRO' approaching. DO NOT DEPLOY ASSETS."
+    }
+  ]
+}

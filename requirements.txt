@@ -1,0 +1,17 @@
+# filename: requirements.txt
+# Thư viện cần thiết cho Autonomy OS (Giai đoạn 0)
+
+# Xử lý hình ảnh và AI Thị giác
+opencv-python
+ultralytics
+
+# Module Âm thanh
+pygame
+gTTS
+
+# Module Dây thần kinh & Máy chủ
+requests
+flask
+
+# Thư viện hỗ trợ
+numpy

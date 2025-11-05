@@ -1,0 +1,23 @@
+{
+  "lat": 10.8231,
+  "lon": 106.6297,
+  "hourly": [
+    {
+      "dt": 1730072400,
+      "temp": 27.0,
+      "wind_speed": 8.0,
+      "pop": 0.9,
+      "visibility": 4000,
+      "weather": [{"id": 211, "main": "Thunderstorm", "description": "thunderstorm"}]
+    },
+    {
+      "dt": 1730076000,
+      "temp": 27.0,
+      "wind_speed": 8.5,
+      "pop": 0.9,
+      "visibility": 3000,
+      "weather": [{"id": 211, "main": "Thunderstorm", "description": "thunderstorm"}]
+    }
+  ],
+  "alerts": []
+}
